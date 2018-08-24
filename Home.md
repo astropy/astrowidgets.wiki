@@ -1,3 +1,3 @@
 Welcome to the `astrowidgets` wiki!
 
-[DevNotes](DevNotes)
+Developer notes that drove the design of the widget: [DevNotes](DevNotes)
