@@ -1,1 +1,3 @@
-Welcome to the astrowidgets wiki!
+Welcome to the `astrowidgets` wiki!
+
+[DevNotes](DevNotes)
