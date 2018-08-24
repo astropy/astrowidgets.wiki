@@ -1,6 +1,3 @@
-Dev Notes
-=========
-
 Developer notes from Erik Tollerud and Matt Craig.
 
 GUI interactions:
